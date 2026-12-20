@@ -1,0 +1,58 @@
+/* Design tokens. Every colour in the app comes from here, in both themes. */
+:root {
+  color-scheme: light dark;
+
+  --bg: #eef2ec;
+  --surface: #fbfcfa;
+  --surface-2: #e2e9de;
+  --ink: #13201a;
+  --ink-2: #485a51;
+  --line: #c8d3c8;
+  --accent: #f2a900;
+  --accent-ink: #261a00;
+  --ok: #17744a;
+  --err: #b3261e;
+  --focus: var(--ink);
+
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "IBM Plex Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  /* Larger radii for big surfaces, smaller for controls. */
+  --r-lg: 22px;
+  --r-md: 14px;
+  --r-sm: 10px;
+
+  --shell: 920px;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f1713;
+    --surface: #16211b;
+    --surface-2: #1f2d26;
+    --ink: #e8f1eb;
+    --ink-2: #a0b3a8;
+    --line: #2c3e35;
+    --accent: #f5b72d;
+    --accent-ink: #241900;
+    --ok: #62d69c;
+    --err: #ff8f86;
+  }
+}
+
+:root[data-theme="light"] { color-scheme: light; }
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0f1713;
+  --surface: #16211b;
+  --surface-2: #1f2d26;
+  --ink: #e8f1eb;
+  --ink-2: #a0b3a8;
+  --line: #2c3e35;
+  --accent: #f5b72d;
+  --accent-ink: #241900;
+  --ok: #62d69c;
+  --err: #ff8f86;
+}

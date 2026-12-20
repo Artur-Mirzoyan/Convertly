@@ -1,0 +1,31 @@
+.formats { margin-top: 3rem; }
+.formats h2 { margin-bottom: 1rem; font: 700 1.5rem/1.2 var(--font-display); letter-spacing: -0.015em; }
+
+.formats__list { display: grid; gap: 0.75rem; }
+
+.formats__row {
+  display: grid;
+  grid-template-columns: 7rem minmax(0, 1fr);
+  gap: 0.5rem 1.25rem;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  background: var(--surface);
+}
+.formats__row dt { font: 700 1.05rem/1.4 var(--font-display); }
+.formats__row dd { display: grid; gap: 0.6rem; }
+
+.formats__group { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.4rem 0.75rem; }
+.formats__label { min-width: 4.5rem; color: var(--ink-2); font-size: 0.88rem; }
+
+.chips { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.chips li {
+  padding: 0.1rem 0.6rem;
+  border-radius: 999px;
+  background: var(--surface-2);
+  font-size: 0.85rem;
+}
+
+@media (max-width: 560px) {
+  .formats__row { grid-template-columns: 1fr; }
+}

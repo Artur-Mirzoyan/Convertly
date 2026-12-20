@@ -1,0 +1,12 @@
+{
+  "name": "convertly",
+  "version": "1.0.0",
+  "description": "Private, in-browser file converter. Nothing is uploaded.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "start": "npx --yes serve . -l 8080",
+    "test": "node --test"
+  }
+}
